@@ -1,21 +1,19 @@
 import { Layout, Container, Heading, Text, Link } from '@noahwright/design';
 import { SiteHeader, SiteFooter } from './SiteChrome.jsx';
+import { COPY } from './content/copy.js';
 
 export function About() {
   return (
     <Layout header={<SiteHeader />} footer={<SiteFooter />}>
       <Container padding="xl" alignItems="center" itemSpacing="sm">
-        <Heading level={1} align="center" gradient eyebrow="About">
-          A busy engineer's VR playground
+        <Heading level={1} align="center" gradient eyebrow={COPY.about.eyebrow.text}>
+          {COPY.about.heading.text}
         </Heading>
         <Text align="center" tone="muted" balance>
-          I'm Noah Wright — a software engineer who never had the spare time to
-          properly dig into VR development, until AI tooling made it possible to
-          actually ship something in the gaps between everything else. This site
-          is that playground.
+          {COPY.about.intro.text}
         </Text>
         <Text align="center" tone="muted">
-          More of my side projects live at{' '}
+          {COPY.about.moreProjects.text}{' '}
           <Link href="https://noahwright.dev" isExternal>
             noahwright.dev
           </Link>
