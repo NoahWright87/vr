@@ -1,6 +1,7 @@
 import { useEffect, useState } from 'react';
 import { Header, Footer, Text, Link, ToggleIcon, initThemeMode, toggleThemeMode } from '@noahwright/design';
 import { Logo } from './Logo.jsx';
+import { COPY } from './content/copy.js';
 
 export function SiteHeader() {
   const [isDark, setIsDark] = useState(() => document.documentElement.dataset.theme === 'dark');
@@ -38,19 +39,19 @@ export function SiteHeader() {
       left={
         <Link href="/" variant="subtle" className="site-home-link">
           <Logo />
-          <strong className="site-name">Noah's VR projects</strong>
+          <strong className="site-name">{COPY.site.name.text}</strong>
         </Link>
       }
       right={
         <>
           <nav className="site-navigation" aria-label="Site navigation">
-            <Link href="/about/" variant="subtle">About</Link>
+            <Link href="/about/" variant="subtle">{COPY.site.navAbout.text}</Link>
           </nav>
           <ToggleIcon
             preset="moon-sun"
             isToggled={isDark}
             onChange={() => setIsDark(toggleThemeMode() === 'dark')}
-            label={isDark ? 'Switch to light mode' : 'Switch to dark mode'}
+            label={isDark ? COPY.site.themeToLight.text : COPY.site.themeToDark.text}
           />
         </>
       }
@@ -64,7 +65,7 @@ export function SiteFooter() {
     <Footer
       bottom={
         <Text align="center" tone="muted">
-          WebXR, tested for Meta Quest 2 · Built with A-Frame · ©{' '}
+          {COPY.site.footerTagline.text} · ©{' '}
           {year} <Link href="/about/" variant="subtle">Noah Wright</Link>
         </Text>
       }
