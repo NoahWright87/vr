@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Impossible Spaces â€” WebXR</title>
+  <title>{{copy:games.impossibleSpaces.title}}</title>
   <script>window.AFRAME_CDN_ROOT = '../../vendor/aframe-1.6.0/';</script>
   <script src="../../vendor/aframe-1.6.0/aframe-v1.6.0.min.js"></script>
   <script type="module" src="../../common/headset-boundary.js"></script>
@@ -23,9 +23,9 @@
 <body>
   <aside id="controls">
     <h1>Impossible Spaces</h1>
-    <p>Enter VR, save and confirm your area, then Watch → Generate level → Generate new rooms. Both generation styles and their settings are in that submenu. Each color is a different space.</p>
+    <p>{{copy:games.impossibleSpaces.intro}}</p>
     <p id="status" role="status">Desktop preview Â· simulated boundary</p>
-    <p>Elevator: enter fully, then poke or point at <strong>RIDE</strong>. The doors close and the world outside changes.</p>
+    <p>{{copy:games.impossibleSpaces.elevator}}</p>
     <details>
       <summary>Preview &amp; generation settings</summary>
       <label>Shape<select id="shape"><option value="rect">Rectangle</option><option value="l">L-shaped</option><option value="notch">Notched</option><option value="chamfer">Chamfered</option></select></label>
@@ -35,7 +35,7 @@
       <label>Margin (m)<input id="margin" type="number" min="0.1" max="0.6" step="0.05" value="0.1"></label>
       <label>Pieces<input id="pieces" type="number" min="2" step="1" value="12"></label>
       <label>Seed<input id="seed" type="number" min="0" max="999999" step="1" value="42"></label>
-      <p>Desktop only: WASD to walk, drag the scene to look, E to ride. The map shows how spaces reuse the same floor.</p>
+      <p>{{copy:games.impossibleSpaces.desktopHelp}}</p>
     </details>
     <button id="generate">Generate new level</button>
     <button id="boundary-toggle">Hide outline</button>

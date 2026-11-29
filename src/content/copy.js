@@ -10,13 +10,10 @@
  * If he reads an AI entry and is happy with it as is, flipping `author` is enough.
  * New copy goes here too, marked "ai" until he's had a go at it.
  *
- * Two kinds of entry live here:
- *   - `site` and most of `about` are read straight from this file by the
- *     React pages (src/SiteChrome.jsx, src/About.jsx). Edit them here only.
- *   - Page titles and the game/prototype groups are mirrored from static HTML,
- *     because those pages are plain HTML with no build step that could read
- *     this file. When you change one of these, change the HTML too:
- *     tests/site-copy.test.js fails until the two match.
+ * The React pages (src/SiteChrome.jsx, src/About.jsx) import this file. The
+ * static HTML pages name an entry instead, like {{copy:games.cubePop.title}},
+ * and copy-html.js fills it in when Vite serves or builds the page. Either way
+ * the words live only here. In an entry, `**word**` shows in bold on HTML pages.
  *
  * Not moved yet (open PR):
  *   - `src/App.jsx`                      (home page intro, group titles, game cards)
@@ -36,7 +33,7 @@
 export const COPY = /** @type {const} */ ({
   /** Header and footer on every React page (src/SiteChrome.jsx). */
   site: {
-    /** Also the home page's <title> in index.html (mirrored). */
+    /** Also the home page's <title> in index.html. */
     name: { author: "ai", text: "Noah's VR projects" },
     navAbout: { author: "ai", text: "About" },
     themeToLight: { author: "ai", text: "Switch to light mode" },
@@ -46,7 +43,7 @@ export const COPY = /** @type {const} */ ({
   },
 
   about: {
-    /** Mirrored: about/index.html <title>. */
+    /** about/index.html <title>. */
     title: { author: "ai", text: "About | Noah's VR projects" },
     eyebrow: { author: "ai", text: "About" },
     heading: { author: "ai", text: "A busy engineer's VR playground" },
@@ -58,7 +55,7 @@ export const COPY = /** @type {const} */ ({
     moreProjects: { author: "ai", text: "More of my side projects live at" },
   },
 
-  /** Mirrored from games/<folder>/index.html. */
+  /** Shown on games/<folder>/index.html. */
   games: {
     cubePop: {
       title: { author: "ai", text: "Cube Pop | Noah's VR projects" },
@@ -97,16 +94,14 @@ export const COPY = /** @type {const} */ ({
       },
     },
     impossibleSpaces: {
-      /** The dash is mis-encoded in the HTML and really shows up like this in the tab. */
-      title: { author: "ai", text: "Impossible Spaces â€” WebXR" },
+      title: { author: "ai", text: "Impossible Spaces — WebXR" },
       intro: {
         author: "ai",
         text: "Enter VR, save and confirm your area, then Watch → Generate level → Generate new rooms. Both generation styles and their settings are in that submenu. Each color is a different space.",
       },
-      /** "RIDE" is bold. */
       elevator: {
         author: "ai",
-        text: "Elevator: enter fully, then poke or point at RIDE. The doors close and the world outside changes.",
+        text: "Elevator: enter fully, then poke or point at **RIDE**. The doors close and the world outside changes.",
       },
       desktopHelp: {
         author: "ai",
@@ -218,7 +213,7 @@ export const COPY = /** @type {const} */ ({
     },
   },
 
-  /** Mirrored from primitives/<folder>/index.html. */
+  /** Shown on primitives/<folder>/index.html. */
   primitives: {
     actions: {
       title: { author: "ai", text: "Action Lab | Noah's VR projects" },

@@ -3,6 +3,7 @@ import { resolve } from 'node:path';
 import { defineConfig } from 'vite';
 import react from '@vitejs/plugin-react';
 import { computeRelayUrl } from './build-relay-url.js';
+import { copyHtml } from './copy-html.js';
 
 const root = import.meta.dirname;
 const output = resolve(root, 'dist');
@@ -38,7 +39,7 @@ function copyRuntimeAssets() {
 }
 
 export default defineConfig({
-  plugins: [react(), copyRuntimeAssets()],
+  plugins: [react(), copyHtml(), copyRuntimeAssets()],
   define: {
     __RELAY_URL__: JSON.stringify(computeRelayUrl(process.env)),
   },
