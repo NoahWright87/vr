@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>3D Model Toybox | Noah's VR projects</title>
+  <title>{{copy:games.modelViewer.title}}</title>
   <link rel="icon" href="../../assets/noah-vr.svg" type="image/svg+xml">
   <link rel="stylesheet" href="./viewer.css">
   <script>window.AFRAME_CDN_ROOT = '../../vendor/aframe-1.6.0/';</script>
@@ -11,12 +11,12 @@
   <script type="module" src="./toybox.js"></script>
 </head>
 <body>
-  <header class="desktop-ui"><div><span class="eyebrow">OPEN THE CHEST. MAKE A SCENE.</span><h1>3D Model Toybox</h1></div><a href="../../">All experiences ↗</a></header>
+  <header class="desktop-ui"><div><span class="eyebrow">{{copy:games.modelViewer.eyebrow}}</span><h1>3D Model Toybox</h1></div><a href="../../">All experiences ↗</a></header>
   <aside id="controls" class="desktop-ui">
     <button id="open-toybox">Open toybox</button>
     <button data-action="gravity" aria-pressed="true">Gravity: ON</button>
     <button data-action="clear">Put all toys away</button>
-    <details><summary>Move &amp; arrange</summary><p>Grip in VR to pick up a toy; release to drop or throw. On desktop, look at a nearby toy and press F to grab/drop; T tosses it, R rotates it. WASD walks; drag to look. Tab opens the watch; backtick opens the visor. Menus: W/S move, D select, A back; or click to focus, click again to select.</p>
+    <details><summary>Move &amp; arrange</summary><p>{{copy:games.modelViewer.moveHelp}}</p>
       <div class="tools"><button data-action="smaller">Smaller</button><button data-action="larger">Larger</button><button data-action="rotate">Rotate</button><button data-action="recall">Bring here</button><button data-action="remove">Put one away</button><button data-action="size">New toy size</button></div>
     </details>
     <p id="status" role="status">228 Kenney models + 14 originals. Open the chest to start.</p>

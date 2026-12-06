@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>Magic Hands | Noah's VR projects</title>
+  <title>{{copy:games.magicHands.title}}</title>
   <link rel="icon" href="../../assets/noah-vr.svg" type="image/svg+xml" />
   <script>window.AFRAME_CDN_ROOT = '../../vendor/aframe-1.6.0/';</script>
   <script src="../../vendor/aframe-1.6.0/aframe-v1.6.0.min.js"></script>
@@ -28,23 +28,23 @@
 </head>
 <body>
   <aside id="overlay">
-    <div class="eyebrow">A hand tracking spell playground</div>
+    <div class="eyebrow">{{copy:games.magicHands.eyebrow}}</div>
     <h1>Magic Hands</h1>
-    <p>Put the controllers down. Your hands are the magic.</p>
-    <p class="quiet">Ready to spar? Portal to the arena off to your right. Enemies stay inside. Block headbutts and slow orbs with your shield; a broken shield needs a second and a fresh palm-out pose. Damage flashes red, with no player HP. Raise fallen enemies with 🤘 + lift.</p>
+    <p>{{copy:games.magicHands.intro}}</p>
+    <p class="quiet">{{copy:games.magicHands.arena}}</p>
     <details>
-      <summary>Learn the eight spells</summary>
+      <summary>{{copy:games.magicHands.spellsHeading}}</summary>
       <ul>
-        <li><strong>Lightning bolt</strong> — point your index finger and loosely curl the others. The blue guide averages the direction of your whole hand and index finger; a bright marker shows aim assistance. Fold your thumb roughly parallel to your finger and hold it there for weaker automatic bolts. Raise it to stop. Either hand works independently.</li>
-        <li><strong>Farsight</strong> — touch fingertips above and the heels of your hands below to make a circle or diamond. Thumb contact and exact finger shapes do not matter. Bring the window close to your face for about 10× zoom, or extend your arms for about 2×.</li>
-        <li><strong>Shield</strong> — extend an open hand to roughly 80% of your arm's reach with the palm facing outward. Each hand makes a 0.5 m shield; bring both extended open hands within 40 cm for a 1 m shield. Retract to dismiss.</li>
-        <li><strong>Boulder fists</strong> — close an empty fist and wait for stone to grow around it. Punch a nearby target or loose stone, then retract to punch again. Relax your hand to shed the boulder.</li>
-        <li><strong>Fireball</strong> — briefly hold a cupped palm upward, or scoop a little, to gather fire. Throw or simply thrust forward; exact finger opening is unnecessary. Look toward the target to guide the throw. You can gather another immediately. Open palm-down at rest to dismiss it.</li>
-        <li><strong>Telekinesis</strong> — point at a highlighted rune prop and pinch to lift. Yank your hand back, then open it like a glove to summon and catch the prop. Push forward to throw. Close then open to release, or turn an open catching hand palm-down. Gentle releases hover; thrown props settle and float back up. Close your hand or pinch around a nearby prop to grab it directly, even while wearing a boulder.</li>
-        <li><strong>Portal</strong> — bring your open hands close together at chest height, backs together and palms facing out. Look toward a destination; hand direction adds a small aiming bias. Simply spread your hands apart to open a rectangular doorway. Grab either side with a fist or pinch to keep it open, then pull back to travel, or step through. The exit faces your old location. Unheld portals shrink away. The back is solid; nested entrances show static.</li>
-        <li><strong>Necromancy</strong> — visit the small graveyard behind the starting point. Extend index + pinky and curl the middle/ring fingers (🤘); your thumb does not matter. Eligible graves glow. Look toward a grave and lift your upright hand to raise a skeleton. Up to three minions follow and wander nearby. Raising a fourth makes the oldest collapse and sink. Point the horns toward a marked target to order an attack; point down to call the group back.</li>
+        <li><strong>Lightning bolt</strong> — {{copy:games.magicHands.spells.0}}</li>
+        <li><strong>Farsight</strong> — {{copy:games.magicHands.spells.1}}</li>
+        <li><strong>Shield</strong> — {{copy:games.magicHands.spells.2}}</li>
+        <li><strong>Boulder fists</strong> — {{copy:games.magicHands.spells.3}}</li>
+        <li><strong>Fireball</strong> — {{copy:games.magicHands.spells.4}}</li>
+        <li><strong>Telekinesis</strong> — {{copy:games.magicHands.spells.5}}</li>
+        <li><strong>Portal</strong> — {{copy:games.magicHands.spells.6}}</li>
+        <li><strong>Necromancy</strong> — {{copy:games.magicHands.spells.7}}</li>
       </ul>
-      <p class="quiet">Enable hand tracking on your Quest, then enter VR. Held spells survive brief hand occlusion for 1.5 seconds. Unseen hands cannot start new actions; lightning pauses until tracking returns.</p>
+      <p class="quiet">{{copy:games.magicHands.handTracking}}</p>
     </details>
     <div id="desktop-rehearsal">
       <div id="spell-controls" aria-label="Desktop spell pose">
@@ -59,9 +59,9 @@
       </div>
       <div id="farsight-controls" hidden><label>Face distance <input id="face-distance" aria-label="Farsight distance from face" type="range" min="0.12" max="0.65" step="0.005" value="0.40" /></label></div>
       <div id="shield-controls" hidden><label>Arm extension <input id="shield-distance" aria-label="Shield arm extension" type="range" min="0.20" max="0.70" step="0.01" value="0.65" /></label></div>
-      <p class="quiet">Desktop: drag to look, WASD to move. Space/click uses the right hand; Q uses the left. Lightning: hold to fire automatically. Boulders: hold to punch, release to retract. Fire: hold to scoop, release to throw; repeat without resetting. Telekinesis: hold to pinch, G yanks then opens a catching glove, T pushes to throw. Farsight: scroll or slide face distance. Shield: slide arm extension; H switches one/two hands.</p>
-      <p class="quiet">Portal: 7 brings both palms out. Look toward clear ground, then hold Space/click to spread the hands apart. Release Space, then hold G to grab a side and pull through.</p>
-      <p class="quiet">Necromancy: 8 makes horns. Turn toward the graveyard behind you; hold Space to lift and raise, then release to lower. Turn toward the targets and press G to point/attack, or T to point down/recall. Q lifts the left hand.</p>
+      <p class="quiet">{{copy:games.magicHands.desktopHelp.0}}</p>
+      <p class="quiet">{{copy:games.magicHands.desktopHelp.1}}</p>
+      <p class="quiet">{{copy:games.magicHands.desktopHelp.2}}</p>
     </div>
     <button id="reset">Reset score · R</button> <a href="../../index.html">All experiences</a>
     <div id="status" role="status">Preparing the spell courtyard…</div>
